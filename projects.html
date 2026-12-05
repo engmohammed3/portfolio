@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Mohammed Abdelmotileb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&family=Lora:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Mohammed Abdelmotileb</a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="open-search" class="icon-btn" title="Search site" aria-label="Search site">&#128269;</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>Engineering Projects</h1>
+    <p>Freelance MEP designs, coordinated BIM models, parametric Revit families, and EV engineering.</p>
+    <div style="margin-top:20px;">
+      <a href="https://drive.google.com/drive/folders/11uR0nQUkg49SL79t2lRvYhcmaux5sksF?usp=drive_link" target="_blank" rel="noopener" class="btn btn-primary">Open Master Freelance Drive Folder &rarr;</a>
+    </div>
+  </header>
+
+  <section class="section section-white">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-pill active" data-filter="all">All Projects</button>
+        <button class="filter-pill" data-filter="mep">MEP Freelance</button>
+        <button class="filter-pill" data-filter="bim">Revit BIM</button>
+        <button class="filter-pill" data-filter="ev">Vehicle Dynamics</button>
+      </div>
+
+      <div class="grid-3">
+        <!-- 1. Balady Poultry -->
+        <article class="card" data-category="mep bim">
+          <img class="card-img" src="https://media.licdn.com/dms/image/v2/D5622AQGG-bEZDRw2HQ/feedshare-shrink_480/B56aDTzrdEIMAg-/0/1790259935386?e=1798070400&v=beta&t=_wuJJTFoMCs2IFgRxNaCxV9LGmjXNttVxod2oxDIE_Q" alt="Balady Poultry Admin Building" />
+          <span class="card-tag">Wadi Bin Hashbal, KSA &bull; Jun 2026</span>
+          <h3>Balady Poultry Co. — Admin Building</h3>
+          <p class="card-meta">1,400 m&sup2; &bull; Basement + 4 Floors</p>
+          <p>Shop drawings for VRF and smoke management systems, with full coordination of ductwork, elevations, lighting, and plumbing.</p>
+          <button class="expand-btn" data-label="Scope Details" aria-expanded="false">Scope Details</button>
+          <div class="expand-content">
+            <strong>Owner:</strong> Balady Poultry Co.<br />
+            <strong>Deliverables:</strong> Coordinated MEP shop drawings ensuring clash-free routing with existing structural elements.
+          </div>
+          <div style="margin-top:14px;">
+            <a href="https://drive.google.com/drive/folders/1me1k80HtVB7sNdA1TpNZj_39keNtwTTD?usp=drive_link" target="_blank" rel="noopener" class="btn btn-teal btn-sm">View Documents</a>
+          </div>
+        </article>
+
+        <!-- 2. Proposed Warehouse Dubai -->
+        <article class="card" data-category="mep bim">
+          <img class="card-img" src="assets/dubai-warehouse.png" alt="Dubai Proposed Warehouse MEP" />
+          <span class="card-tag">Dubai, UAE &bull; Aug 2026</span>
+          <h3>Proposed Warehouse (Dubai)</h3>
+          <p class="card-meta">Client: MMS Project Management</p>
+          <p>Complete design of all MEP systems, including HVAC, firefighting, and plumbing networks.</p>
+          <button class="expand-btn" data-label="Scope Details" aria-expanded="false">Scope Details</button>
+          <div class="expand-content">
+            <strong>Scope:</strong> Full MEP design package covering HVAC air distribution, fire protection, and domestic water/drainage systems.
+          </div>
+          <div style="margin-top:14px;">
+            <a href="https://drive.google.com/drive/folders/1QY3XF1C6QSP2m-24mnk1aPBp_I7XjTcV?usp=drive_link" target="_blank" rel="noopener" class="btn btn-teal btn-sm">View Documents</a>
+          </div>
+        </article>
+
+        <!-- 3. Imam University Gym -->
+        <article class="card" data-category="mep">
+          <img class="card-img" src="assets/imam-gym.png" alt="Imam University Gym Riyadh" />
+          <span class="card-tag">Riyadh, KSA &bull; Jun 2026</span>
+          <h3>Gym — Imam Muhammad ibn Saud Islamic Univ.</h3>
+          <p class="card-meta">6,275 m&sup2; &bull; 3 Floors</p>
+          <p>Redesign of the water supply network, including the integration of central and individual water heating systems.</p>
+          <button class="expand-btn" data-label="Scope Details" aria-expanded="false">Scope Details</button>
+          <div class="expand-content">
+            <strong>Scope:</strong> Complete water supply network redesign and hot water system integration across 3 floors.
+          </div>
+          <div style="margin-top:14px;">
+            <a href="https://drive.google.com/drive/folders/1F1KMwx3NbNC_67_5nLFGem700AmpgMKJ?usp=drive_link" target="_blank" rel="noopener" class="btn btn-teal btn-sm">View Documents</a>
+          </div>
+        </article>
+
+        <!-- 4. Residential Building / Saudi Compound -->
+        <article class="card" data-category="mep">
+          <img class="card-img" src="assets/saudi-compound.png" alt="Saudi Residential Building &amp; Compound" />
+          <span class="card-tag">Saudi Arabia &bull; Oct–Nov 2026</span>
+          <h3>Residential Building &amp; Compound (KSA)</h3>
+          <p class="card-meta">Software: AutoCAD</p>
+          <p>Complete design of plumbing systems (water supply and drainage networks) for a residential building/compound in Saudi Arabia.</p>
+          <div style="margin-top:14px;">
+            <a href="https://drive.google.com/drive/folders/1Xj3vXTI_keb1K5D3DWXBbJvgL-UW4bC9?usp=drive_link" target="_blank" rel="noopener" class="btn btn-teal btn-sm">View Documents</a>
+          </div>
+        </article>
+
+        <!-- 5. Bedayaa Hospital -->
+        <article class="card" data-category="mep bim">
+          <img class="card-img" src="assets/bedayaa-firepump.jpg" alt="Bedayaa Hospital Fire Pump &amp; MEP" />
+          <span class="card-tag">Menofia, Egypt &bull; Jul–Sep 2025</span>
+          <h3>Bedayaa Hospital</h3>
+          <p class="card-meta">3 Floors &bull; Medical Facility MEP</p>
+          <p>3-floor medical facility MEP design (HVAC, firefighting, plumbing), full load estimation, air distribution design, equipment selection, Elite hydraulic calculations, shop drawings &amp; BOQs.</p>
+          <button class="expand-btn" data-label="Scope Details" aria-expanded="false">Scope Details</button>
+          <div class="expand-content">
+            <strong>HVAC:</strong> Full load estimation, air distribution design, equipment selection, duct sizing, chiller plant design &amp; BOQ.<br />
+            <strong>Firefighting:</strong> Sprinkler layouts, hydraulic calculations via Elite Software, pipe schedules &amp; BOQ.<br />
+            <strong>Plumbing:</strong> Water supply, drainage, tank sizing, pipe schedules &amp; BOQ.
+          </div>
+          <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="https://drive.google.com/file/d/1SolGRjBVDjEiZmCRlcNnZX2K-bqrJAdI/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-teal btn-sm">HVAC File</a>
+            <a href="https://drive.google.com/file/d/1Tjd4cMQH1c-FAcEK8p_hAF9FAqajLCVe/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm">Plumbing/BIM</a>
+          </div>
+        </article>
+
+        <!-- 6. Smart Arch Office -->
+        <article class="card" data-category="mep bim">
+          <img class="card-img" src="assets/smart-office.png" alt="Smart Arch Office Revit BIM" />
+          <span class="card-tag">BIM &bull; Jan–Mar 2025</span>
+          <h3>Smart Arch Office</h3>
+          <p class="card-meta">Software: Revit MEP</p>
+          <p>Designed and modeled Firefighting, Plumbing, and HVAC systems with clash-free coordination inside the BIM environment.</p>
+          <button class="expand-btn" data-label="Scope Details" aria-expanded="false">Scope Details</button>
+          <div class="expand-content">
+            <strong>HVAC:</strong> Load estimation, air distribution, fan coil unit (FCU) selection &amp; full shop drawings.<br />
+            <strong>Firefighting &amp; Plumbing:</strong> Sprinkler layouts, domestic water supply &amp; drainage networks.
+          </div>
+          <div style="margin-top:14px;">
+            <a href="https://drive.google.com/file/d/1Tjd4cMQH1c-FAcEK8p_hAF9FAqajLCVe/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-teal btn-sm">View Documents</a>
+          </div>
+        </article>
+
+        <!-- 7. Villa Moussa -->
+        <article class="card" data-category="mep">
+          <img class="card-img" src="assets/villa-moussa.png" alt="Villa Moussa AutoCAD MEP" />
+          <span class="card-tag">Residential &bull; Jul–Sep 2024</span>
+          <h3>Villa Moussa</h3>
+          <p class="card-meta">Software: AutoCAD &amp; AutoFluid</p>
+          <p>Designed HVAC (Duct Concealed &amp; Split units), Firefighting, and Plumbing systems with detailed AutoFluid hydraulic calculations and piping layouts.</p>
+        </article>
+
+        <!-- 8. Villa Badreya Alblooshi -->
+        <article class="card" data-category="mep bim">
+          <img class="card-img" src="assets/villa-badreya.png" alt="Villa Badreya Alblooshi Revit MEP" />
+          <span class="card-tag">Residential &bull; Jul–Aug 2024</span>
+          <h3>Villa Badreya Alblooshi</h3>
+          <p class="card-meta">Software: Revit MEP</p>
+          <p>Developed HVAC, Firefighting, and Plumbing systems using Revit MEP, focusing on BIM coordination and system optimization.</p>
+        </article>
+
+        <!-- 9. EV Manufacturing (EVER) -->
+        <article class="card" data-category="ev">
+          <img class="card-img" src="https://media.licdn.com/dms/image/v2/D4D2DAQGnqUxpWbpMYg/profile-treasury-image-shrink_480_480/B4DZYGactVH4AM-/0/1743864326728?e=1797073200&v=beta&t=HacoPH04c60lwOMPhXf8z4ZpqJhl2UerZR6uMwRab4o" alt="SVU Racing EV Night Fury" />
+          <span class="card-tag">EVER Rally &bull; 2023 – 2026</span>
+          <h3>Electric Vehicle — SVU Racing Team</h3>
+          <p class="card-meta">Vehicle Dynamics &amp; Suspension Lead</p>
+          <p>Designed, simulated (FEA), and manufactured the suspension &amp; vehicle dynamics subsystem for the Electric Vehicle Rally (EVER) competition.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <h3 class="serif" style="color:#ffffff;margin-bottom:6px;">Let's Connect</h3>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/mohammed-abdalmotileb/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.youtube.com/@EngMohammedAhmed" target="_blank" rel="noopener">YouTube</a>
+        <a href="mailto:mohammedabdalmotileb@gmail.com">mohammedabdalmotileb@gmail.com</a>
+        <a href="https://wa.me/201015352204" target="_blank" rel="noopener">WhatsApp (+20 101 535 2204)</a>
+        <a href="https://drive.google.com/drive/folders/11uR0nQUkg49SL79t2lRvYhcmaux5sksF?usp=drive_link" target="_blank" rel="noopener">Freelance Drive</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Mohammed Ahmed Abdelmotileb &bull; Egypt</p>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="Search site">
+    <div class="search-box">
+      <div class="search-input-row">
+        <input id="search-input" type="text" placeholder="Search pages, projects, skills, certificates..." />
+        <button id="close-search" class="btn btn-teal btn-sm">Close</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
